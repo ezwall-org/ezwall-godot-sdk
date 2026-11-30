@@ -1,0 +1,8 @@
+.gradle/
+build/
+plugin/build/
+addons/ezwall/bin/
+local.properties
+.idea/
+.DS_Store
+Thumbs.db

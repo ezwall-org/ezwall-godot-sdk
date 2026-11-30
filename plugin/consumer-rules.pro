@@ -1,0 +1,1 @@
+-keep class gg.ezwall.godot.EzwallGodotPlugin { *; }
